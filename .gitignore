@@ -1,0 +1,18 @@
+# Dataset
+data/
+
+# Modèles
+models/
+
+# Rapports
+reports/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Base Anaconda
+anaconda_projects/
+
+# Python
+__pycache__/
+*.pyc
